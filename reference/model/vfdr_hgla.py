@@ -1,4 +1,3 @@
-"""Multimodal FixMatch model, VFDR training loss, and HGLA logit adjustment."""
 
 import torch
 import torch.nn as nn
