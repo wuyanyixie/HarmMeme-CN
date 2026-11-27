@@ -36,7 +36,7 @@ class FeatureExtractor(nn.Module):
             input_ids=meme_desc_input_ids, attention_mask=meme_desc_attention_mask)
         meme_desc_feat = meme_desc_out['pooler_output']
 
-        fused_text = text_feat + self.text_weight * meme_desc_feat + text_desc_feat
+        fused_text = text_feat + self.text_weight * meme_desc_feat
 
         return self.dropout(self.text_proj(fused_text))
 
@@ -257,7 +257,7 @@ class VFDRLoss(nn.Module):
 
 
 class FixMatchLoss(nn.Module):
-    def __init__(self, threshold=0.95, num_classes=5, lambda_u=1.0,
+    def __init__(self, threshold=0.85, num_classes=5, lambda_u=1.0,
                  class_weights=None):
         super().__init__()
         self.threshold = threshold
