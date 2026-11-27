@@ -1,0 +1,27 @@
+{
+  "synthetic_001": {
+    "image_id": "synthetic_001",
+    "ocr_text": "今天先暂停一下",
+    "description": "猫趴在茶杯旁闭眼休息，文字把短暂的放松比作按下暂停键。"
+  },
+  "synthetic_002": {
+    "image_id": "synthetic_002",
+    "ocr_text": "你可真会修",
+    "description": "水管缠满胶带却仍在漏水，文字表面称赞，实际在讽刺修理结果。"
+  },
+  "synthetic_003": {
+    "image_id": "synthetic_003",
+    "ocr_text": "今天只想当咸鱼",
+    "description": "人物裹着毯子躺在沙发上，用“咸鱼”比喻只想休息的自己。"
+  },
+  "synthetic_004": {
+    "image_id": "synthetic_004",
+    "ocr_text": "这事真是离谱",
+    "description": "乐谱飞出谱架，把“离谱”画成字面场景，用来吐槽事情荒唐。"
+  },
+  "synthetic_005": {
+    "image_id": "synthetic_005",
+    "ocr_text": "又跑了一天，还是在原地",
+    "description": "仓鼠在滚轮中不停地跑，画面借原地打转表达忙碌却没有进展的挫败感。"
+  }
+}
