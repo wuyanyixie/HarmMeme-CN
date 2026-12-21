@@ -1,9 +1,17 @@
 ## Code Availability
 
-This repository contains selected implementation files for Vision–Fusion
-Disagreement Regularization (VFDR) and Harmfulness-Guided Logit Adjustment
-(HGLA), along with an example configuration.
-The training and evaluation code and configurations needed to reproduce the main results will be released upon acceptance.
+This repository contains selected implementations of Vision–Fusion
+Disagreement Regularization (VFDR) and Harmfulness-Guided Logit
+Adjustment (HGLA).
 
-## Data Access
-To request access to HarmMeme-CN for non-commercial research, please complete the [data access request form](https://docs.google.com/forms/d/e/1FAIpQLSf5-SfW6oYmiRy5LG3KZGTkSwkQF2XsFD69NWtv6mZHZ867jw/viewform). We review each request and send approved materials or access instructions to the email address provided in the form.
+The complete training and evaluation code and configuration files
+needed to reproduce the main results will be released upon acceptance.
+
+## Data Availability
+
+All 17,502 images in HarmMeme-CN are publicly available on
+[Figshare](https://doi.org/10.6084/m9.figshare.35146447).
+
+The full manual annotations, including the five-class labels and
+the annotations distinguishing explicit from implicit harm,
+will be released upon acceptance.
